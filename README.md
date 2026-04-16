@@ -1,3 +1,65 @@
+# Event Management System
+
+This repository contains an Event Management System generated using Crudly AI. It demonstrates how event-related operations can be structured into a complete system using automated CRUD generation.
+
+## Overview
+
+The system is designed to manage event planning and execution, including event creation, attendee handling, ticket management, and payment tracking through multiple interconnected modules. Each module follows standard CRUD operations, ensuring a structured and scalable system.
+
+## Tech Stack
+
+- Laravel (Backend)
+- React (Frontend)
+- MySQL (Database)
+
+## Modules
+
+- Event Categories – Manage event categories  
+- Events – Manage event details  
+- Attendees – Manage attendee information  
+- Tickets – Manage ticket types and pricing  
+- Registrations – Manage event registrations  
+- Payments – Manage payment transactions  
+
+## How This Was Generated
+
+This project was fully generated using Crudly AI-based CRUD generator.
+
+**Prompt Used:**
+Create an Event Management System with CRUD functionality.
+
+Modules:
+- Event Categories
+- Events
+- Attendees
+- Tickets
+- Registrations
+- Payments
+
+Requirements:
+- Define proper relationships between modules
+- Generate full CRUD operations
+
+## About Crudly
+
+Crudly is an AI-powered system that generates structured applications automatically. It helps developers eliminate repetitive coding by generating:
+
+- Data models  
+- Relationships  
+- CRUD operations  
+- Base project structure  
+
+## Why Use Crudly
+
+- Faster development  
+- Structured code generation  
+- Reduced manual effort  
+- Easy scalability  
+
+## Setup Guide
+
+Below are the steps to run this project locally.
+
 # Crudly Generated Code Setup
 
 This README provides setup instructions for the generated Laravel application with CRUD functionality.
@@ -110,3 +172,4 @@ Ensure you're using Node.js 18+ for React 19 compatibility.
 ## Support
 
 For issues related to the generated CRUD functionality, please refer to the Crudly documentation or contact support.
+Email: info@crudly.ai
